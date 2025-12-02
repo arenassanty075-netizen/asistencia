@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<!-- Define el idioma de la página como español -->
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Permite usar caracteres especiales como ñ y tildes -->
+    <title>Inicio de Sesión</title>
+    <!-- Título que se verá en la pestaña del navegador -->
+
+    <!-- Enlace al CSS externo que contiene los estilos del formulario -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- 📋 Formulario de inicio de sesión -->
+    <!-- La clase "form-registro" aplica los estilos del CSS ya creado -->
+    <!-- action="login.php" -> indica que los datos se enviarán al archivo login.php -->
+    <!-- method="POST" -> asegura que los datos se envíen de forma segura y no visibles en la URL -->
+    <form class="form-registro" action="login.php" method="POST">
+
+        <!-- Título del formulario -->
+        <h2>Iniciar Sesión</h2>
+
+        <!-- Campo para ingresar el correo electrónico -->
+        <label for="correo">Correo:</label>
+        <!-- Etiqueta asociada al input de correo -->
+        <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required>
+        <!-- type="email" -> valida que se escriba un correo válido -->
+        <!-- id y name -> identifican el campo y lo envían al servidor -->
+        <!-- placeholder -> texto de ayuda dentro del input -->
+        <!-- required -> obliga a llenar este campo antes de enviar -->
+
+        <!-- Campo para ingresar la contraseña -->
+        <label for="clave">Contraseña:</label>
+        <!-- Etiqueta asociada al input de contraseña -->
+        <input type="password" id="clave" name="clave" placeholder="Tu contraseña" required>
+        <!-- type="password" -> oculta los caracteres escritos -->
+        <!-- required -> no permite enviar el formulario vacío -->
+
+        <!-- Botón para enviar los datos -->
+        <button type="submit">Entrar</button>
+        <!-- type="submit" -> envía los datos al archivo PHP indicado en "action" -->
+        <p>¿Quieres registrarse? <a href="index.html">Registrarse aqui </a></p>
+    </form>
+
+    <!-- Enlace a un archivo JavaScript externo (opcional) -->
+    <!-- Aquí podrías validar los datos antes de enviarlos o mostrar mensajes -->
+    <script src="script.js"></script>
+</body>
+
+</html>
